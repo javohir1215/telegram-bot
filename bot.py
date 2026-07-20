@@ -24,7 +24,9 @@ from telegram.ext import (
 # SOZLAMALAR
 # =========================
 
-TOKEN = "TOKENINGNI_SHU_YERGA_QOY"
+import os
+
+TOKEN = os.getenv("TOKEN")
 
 YOUTUBE_LINK = "https://www.youtube.com/@23.romance"
 
